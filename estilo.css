@@ -1,0 +1,13 @@
+/* Configurações gerais da página */
+body {
+    background-color: #f2f2f2;
+    padding: 30px;
+}
+
+/* Caixa utilizada no formulário e na página de resposta */
+.caixa {
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+}

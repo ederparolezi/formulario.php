@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro</title>
+
+    <!-- Biblioteca W3.CSS -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <!-- Nosso arquivo CSS -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <div class="w3-container w3-card-4 caixa">
+
+        <h1 class="w3-center">Cadastro Lojas Brincos e Companhia</h1>
+
+        <!--
+            Os dados serão enviados pelo método POST
+            para o arquivo processaCadastro.php
+        -->
+        <form method="post" action="processaCadastro.php">
+
+            <label>Nome completo:</label>
+            <input
+                class="w3-input w3-border"
+                type="text"
+                name="nomeCompleto"
+                placeholder="Digite seu nome completo">
+
+            <br>
+
+            <label>Idade:</label>
+            <input
+                class="w3-input w3-border"
+                type="text"
+                name="idade"
+                placeholder="Ex.: 18">
+
+            <br>
+
+            <label>Profissão:</label>
+            <input
+                class="w3-input w3-border"
+                type="text"
+                name="profissao"
+                placeholder="Ex.: Professor">
+
+            <br>
+
+            <label>Salário pretendido:</label>
+            <input
+                class="w3-input w3-border"
+                type="text"
+                name="salarioPretendido"
+                placeholder="Ex.: 3000">
+
+            <br>
+
+            <label>Experiência anterior:</label>
+
+            <textarea
+                class="w3-input w3-border"
+                name="experiencia"
+                rows="5"
+                placeholder="Descreva sua experiência profissional"></textarea>
+
+            <br>
+
+            <input
+                class="w3-button w3-blue w3-block"
+                type="submit"
+                value="Enviar">
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
